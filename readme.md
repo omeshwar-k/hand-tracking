@@ -13,4 +13,4 @@ pip install -r requirements.txt
 ## run 
 python hand_tracking.py
 
-"# hand-tracking" 
+
